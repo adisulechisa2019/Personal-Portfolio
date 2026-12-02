@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(201, 206, 207);
+    color: #110404;
+    font-size: 16px;
+    line-height: 1.6;
+    min-height: 100vh;
+    width: 100%;
+}
+header{
+    background-color: #20201b;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+
+   
+}
+h1{
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+nav{
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #4364ac;
+    border-radius: 8px;
+    width: 100%;
+   
+  
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  
+}
+nav ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-weight:bold;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    background-color: #a5ad30;
+    color: #222;
+    border-radius: 5px;
+  
+}
+
+main{
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: block;
+}
+section{
+    background-color:white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+section h2{
+    color: #0a0a0a;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #030303;
+    padding-bottom: 10px;
+}
+section p{
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #3d3838;
+    text-align: justify;
+}
+section ul{
+    padding-left: 30px;
+    margin-bottom: 15px;
+    list-style-type: disc;
+    line-height: 2;
+    color: #333;
+
+}
+section ul li{
+    margin-bottom: 10px;
+    padding: 3px;
+    font-size: 16px;
+    color:#444444;
+    
+}
+section ul li:hover{
+    background-color: #e0e0e0;
+    border-radius: 5px;
+}
+section img{
+    max-width:100%;
+    height: auto;
+    display:block;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+section figure{
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color:#d6cfcf;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+    max-width: 500px;
+}
+section figcaption{
+    font-size: 14px;
+    color: #555;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 10px;
+    line-height: 1.6;
+    text-align: center;
+}
+section article{
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    border-left:5px solid #4364ac;
+    border-color: #4364ac;
+    cursor: pointer;
+}
+section article h3{
+    font-size: 20px;
+    color:#383834;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1.4;
+}
+section article p{
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    text-align: justify;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+}
+section article:hover{
+    background-color: #eee;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-left-color: #a5ad30; 
+    border-right-color: #a5ad30;
+    border-top-color: #a5ad30;
+    border-bottom-color: #a5ad30;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    opacity: 0.95;
+}
+section article:hover h3{
+    color: blue;
+    transform: scale(1.05);
+    letter-spacing: normal;
+    text-decoration: underline;
+    text-decoration-color: blueviolet;
+    text-decoration-thickness: 2px;
+    text-decoration-style: wavy;
+    transition: all 0.3s ease-in-out;
+} 
+section article:hover p{
+    color: #222;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+    transform: translateX(3px);
+    opacity: 0.9;
+}
+section#gallery{
+    display: flex;
+    gap: 15px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+section#gallery figure{
+    margin: 0;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(173, 17, 17, 0.1);
+}
+section#gallery figure img {
+   width:100%;
+   height:auto;
+   object-fit: cover;
+   border-radius: 8px;
+   display: block;
+   margin-bottom: 10px;
+   transition: transform 0.3s ease;
+}
